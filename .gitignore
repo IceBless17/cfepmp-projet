@@ -1,0 +1,11 @@
+/vendor/
+/.env
+/uploads/temp/*
+!/uploads/temp/.gitkeep
+/uploads/profils/*
+/uploads/formateurs/*
+/uploads/formations/*
+/uploads/articles/*
+/uploads/documents/*
+/uploads/attestations/*
+!uploads/**/.gitkeep
